@@ -1,0 +1,44 @@
+﻿## Interface: 100000
+## Author: Arith	
+## Version: @project-version@
+## Dependencies: AtlasLoot
+## LoadOnDemand: 1
+
+#@non-debug@
+## Title: @localization(locale="enUS", key="Title-Shadowlands", namespace="ToC")@
+## Title-deDE: @localization(locale="deDE", key="Title-Shadowlands", namespace="ToC")@
+## Title-esES: @localization(locale="esES", key="Title-Shadowlands", namespace="ToC")@
+## Title-esMX: @localization(locale="esMX", key="Title-Shadowlands", namespace="ToC")@
+## Title-frFR: @localization(locale="frFR", key="Title-Shadowlands", namespace="ToC")@
+## Title-itIT: @localization(locale="itIT", key="Title-Shadowlands", namespace="ToC")@
+## Title-koKR: @localization(locale="koKR", key="Title-Shadowlands", namespace="ToC")@
+## Title-ptBR: @localization(locale="ptBR", key="Title-Shadowlands", namespace="ToC")@
+## Title-ruRU: @localization(locale="ruRU", key="Title-Shadowlands", namespace="ToC")@
+## Title-zhCN: @localization(locale="zhCN", key="Title-Shadowlands", namespace="ToC")@
+## Title-zhTW: @localization(locale="zhTW", key="Title-Shadowlands", namespace="ToC")@
+## Notes: @localization(locale="enUS", key="Notes-Shadowlands", namespace="ToC")@
+## Notes-deDE: @localization(locale="deDE", key="Notes-Shadowlands", namespace="ToC")@
+## Notes-esES: @localization(locale="esES", key="Notes-Shadowlands", namespace="ToC")@
+## Notes-esMX: @localization(locale="esMX", key="Notes-Shadowlands", namespace="ToC")@
+## Notes-frFR: @localization(locale="frFR", key="Notes-Shadowlands", namespace="ToC")@
+## Notes-itIT: @localization(locale="itIT", key="Notes-Shadowlands", namespace="ToC")@
+## Notes-koKR: @localization(locale="koKR", key="Notes-Shadowlands", namespace="ToC")@
+## Notes-ptBR: @localization(locale="ptBR", key="Notes-Shadowlands", namespace="ToC")@
+## Notes-ruRU: @localization(locale="ruRU", key="Notes-Shadowlands", namespace="ToC")@
+## Notes-zhCN: @localization(locale="zhCN", key="Notes-Shadowlands", namespace="ToC")@
+## Notes-zhTW: @localization(locale="zhTW", key="Notes-Shadowlands", namespace="ToC")@
+#@end-non-debug@
+#@debug@
+## Title: AtlasLoot |cFF0099FF[Shadowlands]|r
+
+## Notes: AtlasLoot loot tables from Shadowlands
+#@end-debug@
+
+## X-Category: Map
+## X-License: GPL v2
+## X-Website: http://www.atlasloot.net
+
+## X-AtlasLoot-LootModule: 1
+## X-AtlasLoot-ModuleName: Shadowlands
+
+data.lua
