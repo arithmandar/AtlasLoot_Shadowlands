@@ -12,20 +12,9 @@ local GetAchievementInfo = GetAchievementInfo
 -- ----------------------------------------------------------------------------
 -- AddOn namespace.
 -- ----------------------------------------------------------------------------
-local addonname = ...
+local _, private = ...
 local AtlasLoot = _G.AtlasLoot
-local data = AtlasLoot.ItemDB:Add(addonname, 9)
-
-local moduleMeta = {
-		addonName = addonname,
-		icon = "Interface\\ICONS\\achievement_mythicdungeons_shadowlands",
-		name = EXPANSION_NAME8,
-		tt_title = nil,		-- ToolTip title
-		tt_text = nil,		-- ToolTip text
-}
-
-AtlasLoot:RegisterModules(addonname, moduleMeta)
-
+local data = private.data
 local AL = AtlasLoot.Locales
 
 local RF_DIFF = data:AddDifficulty(AL["Raid Finder"], "LFRWithPreset", {
@@ -104,44 +93,6 @@ local AC_ITTYPE = data:AddItemTableType("Achievement", "Item")
 local DUNGEON_CONTENT = data:AddContentType(AL["Dungeons"], ATLASLOOT_DUNGEON_COLOR)
 local RAID_CONTENT = data:AddContentType(AL["Raids"], ATLASLOOT_RAID_COLOR)
 
--- Shared loot tables
-local BATTLEFORAZEROTH_DUNGEON_HERO_AC_TABLE = {	--[BattleforAzeroth Dungeon Hero]
-	name = select(2, GetAchievementInfo(12807)),
-	TableType = AC_ITTYPE,
-	ExtraList = true,
-	CoinTexture = "Achievement",
-	[HEROIC_DIFF] = {
-		{ 1, 12807 },
-		{ 2, 12505 },			{ 17, 12501 },
-		{ 3, 12484 },			{ 18, 12832 },
-		{ 4, 12837 },			{ 19, 12825 },
-		{ 5, 12841 },			{ 20, 12845 },
-	},
-}
-
-local BATTLEFORAZEROTH_GLORY_OF_THE_WARTORN_HERO_AC_TABLE = {	--[Glory of the Wartorn Hero]
-	name = select(2, GetAchievementInfo(12812)),
-	TableType = AC_ITTYPE,
-	ExtraList = true,
-	CoinTexture = "Achievement",
-	[MYTHIC_DIFF] = {
-		{ 1, 12812, --[[ "mount239049" ]] },
-		{ 2, 12550 },			{ 17, 12548 },
-		{ 3, 12998 },			{ 18, 12489 },
-		{ 4, 12495 },			{ 19, 12490 },
-		{ 5, 12600 },			{ 20, 12601 },
-		{ 6, 12602 },			{ 21, 12270 },
-		{ 7, 12272 },			{ 22, 12273 },
-		{ 8, 12549 },			{ 23, 12498 },
-		{ 9, 12499 },			{ 24, 12503 },
-		{ 10, 12507 },			{ 25, 12508 },
-		{ 11, 12457 },			{ 26, 12462 },
-		{ 12, 12855 },			{ 27, 12854 },
-		{ 13, 12727 },			{ 28, 12726 },
-		{ 14, 12722 },			{ 29, 12723 },
-		{ 15, 12721 },
-	},
-}
 -- /////////////////////////////////
 -- Instance
 -- /////////////////////////////////
@@ -1275,7 +1226,6 @@ data["Theater of Pain"] = {
 -- /////////////////////////////////
 -- Raid
 -- /////////////////////////////////
-
 data["Shadowlands"] = {
 	EncounterJournalID = 1192,
 	MapID = 1550,

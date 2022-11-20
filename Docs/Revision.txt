@@ -2,6 +2,11 @@
 Revision History:
 =================
 
+* v1.03 (Nov. 20, 2022)
+==========================
+- Re-organize folder structure
+- Added faction items (mostly done by serious2)
+
 * v1.02 (Nov. 20, 2022)
 ==========================
 - ToC update to support WoW 10.0.2
