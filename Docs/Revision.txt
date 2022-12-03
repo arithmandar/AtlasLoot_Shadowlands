@@ -2,6 +2,10 @@
 Revision History:
 =================
 
+* v1.05 (Dec. 03, 2022)
+==========================
+- Added mounts
+
 * v1.04 (Dec. 03, 2022)
 ==========================
 - Fixed encounter ID , now the following boss name is showing properly:
