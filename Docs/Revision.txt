@@ -2,6 +2,13 @@
 Revision History:
 =================
 
+* v1.04 (Dec. 03, 2022)
+==========================
+- Fixed encounter ID , now the following boss name is showing properly:
+  - Blightbone in The Necrotic Wake,
+  - Hakkar the Soulflayer in De Other Side,
+  - Lord Chamberlain in Halls of Atonement
+
 * v1.03 (Nov. 20, 2022)
 ==========================
 - Re-organize folder structure

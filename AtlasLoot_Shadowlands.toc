@@ -44,3 +44,4 @@
 Core\Core.lua
 Core\Instance.lua
 Core\Faction.lua
+Core\Mounts.lua
