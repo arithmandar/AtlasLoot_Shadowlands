@@ -2,6 +2,11 @@
 Revision History:
 =================
 
+* v1.07 (Dec. 05, 2022)
+==========================
+- Added tabards
+- Grouped mounts, tabards, and faction items into Collections
+
 * v1.06 (Dec. 04, 2022)
 ==========================
 - More mount spells
