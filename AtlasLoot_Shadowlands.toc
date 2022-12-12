@@ -44,3 +44,4 @@
 Core\Core.lua
 Core\Instance.lua
 Core\Collections.lua
+Core\PvP.lua
