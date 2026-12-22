@@ -35,7 +35,7 @@
 #@end-debug@
 
 ## X-Category: Map
-## X-License: GPL v2
+## X-License: GPL-2.0-or-later
 ## X-Website: http://www.atlasloot.net
 
 ## X-AtlasLoot-LootModule: 1
